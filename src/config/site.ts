@@ -25,7 +25,6 @@ export const site = {
   },
   hero: {
     name: 'Thaís Bonfim Clemente | ABQ-0695',
-    // role: 'ABQ - 0695',
     title: 'Sua coluna cuidada com calma,',
     emphasis: 'para você não viver travando de novo.',
     text: 'Atendo você individualmente, no consultório ou na sua casa em São Paulo. Avalio seu corpo inteiro, trato a dor de agora e construo com você uma rotina de cuidado.',

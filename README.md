@@ -4,7 +4,7 @@ Site institucional responsivo, criado em Next.js (App Router), TypeScript e Tail
 
 ## Stack e requisitos
 
-- Node.js 22.18+ (recomendado Node 24 LTS), npm.
+- Node.js 24.x LTS, npm.
 - Next.js 16 / React 19 / TypeScript / Tailwind CSS 4.
 - Ícones Lucide; fontes Cormorant Garamond e Montserrat hospedadas localmente via Fontsource.
 - ESLint, testes unitários nativos do Node e testes de navegação Playwright.

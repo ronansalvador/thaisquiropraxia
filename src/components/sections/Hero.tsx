@@ -8,8 +8,7 @@ export default function Hero() {
   return <section id="inicio" className="relative overflow-hidden bg-background">
     <Container className="grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-[1fr_.9fr] lg:gap-20 lg:py-24">
       <div className="relative z-10">
-        <p className="eyebrow mb-2 text-gold-ink">{site.hero.name}</p>
-        <p className="mb-6 text-sm text-muted">{site.hero.role}</p>
+        <p className="eyebrow mb-6 text-gold-ink">{site.hero.name}</p>
         <h1 className="max-w-[650px] font-heading text-[clamp(2.75rem,5vw,4.6rem)] leading-[.99] tracking-[-.035em] text-balance text-primary">{site.hero.title} <em className="font-normal text-secondary">{site.hero.emphasis}</em></h1>
         <p className="mt-6 max-w-lg leading-relaxed text-muted">{site.hero.text}</p>
         <div className="mt-8 flex flex-col items-start gap-3">
